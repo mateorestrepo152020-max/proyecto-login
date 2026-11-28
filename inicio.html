@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Página de inicio</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="contenedor">
+    <h1>Bienvenido</h1>
+    <h2 id="bienvenida"></h2>
+    <p>Has iniciado sesión correctamente.</p>
+    <button id="cerrarSesion">Cerrar sesión</button>
+  </div>
+
+  <!-- Formulario pendiente (Realizar Aprendiz) -->
+  <div class="contenedor formulario-extra">
+    <h2>Registro de Producto</h2>
+    <p class="descripcion">Completa todos los campos. Se usa <strong>FormData</strong> + <strong>querySelector</strong> para validar, guardar en localStorage y mostrar los registros.</p>
+
+    <form id="formProducto">
+      <div class="grid-campos">
+        <input type="text" name="codigo" placeholder="Código del producto *" required>
+        <input type="text" name="nombre" placeholder="Nombre del producto *" required>
+        <input type="text" name="categoria" placeholder="Categoría *" required>
+        <input type="text" name="marca" placeholder="Marca *" required>
+        <input type="text" name="modelo" placeholder="Modelo *" required>
+        <input type="number" name="precio" placeholder="Precio (USD) *" min="0" step="0.01" required>
+        <input type="number" name="stock" placeholder="Stock disponible *" min="0" required>
+        <input type="text" name="unidad" placeholder="Unidad de medida *" required>
+        <input type="text" name="proveedor" placeholder="Proveedor *" required>
+        <input type="text" name="ubicacion" placeholder="Ubicación en almacén *" required>
+        <input type="date" name="fechaIngreso" required>
+        <input type="text" name="color" placeholder="Color *" required>
+        <input type="text" name="material" placeholder="Material *" required>
+        <input type="number" name="peso" placeholder="Peso (kg) *" min="0" step="0.01" required>
+        <input type="text" name="garantia" placeholder="Garantía (meses) *" required>
+        <textarea name="descripcion" placeholder="Descripción detallada *" rows="3" required></textarea>
+      </div>
+
+      <button type="submit">Guardar producto</button>
+      <p id="mensajeForm" class="mensaje"></p>
+    </form>
+
+    <h3>Productos registrados</h3>
+    <div id="listaProductos" class="lista-productos">
+      <p class="vacio">Aún no hay productos registrados.</p>
+    </div>
+  </div>
+
+  <script src="js/inicio.js"></script>
+</body>
+</html>
